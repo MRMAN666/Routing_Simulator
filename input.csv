@@ -1,0 +1,14 @@
+Locations,Pathing,Constellation,Fraction,Test type,Test length,PPO_Mode
+Los Angeles,slant_range,Starlink,1,Latency,0.2,inference
+Malaga,slant_range,Starlink,1,Latency,0.2,inference
+Aalborg,slant_range,Starlink,1,Latency,0.2,inference
+Bangalore,slant_range,Starlink,1,Latency,0.2,inference
+Jeju,slant_range,Starlink,1,Latency,0.2,inference
+Hawaii,slant_range,Starlink,1,Latency,0.2,inference
+Azores,slant_range,Starlink,1,Latency,0.2,inference
+Cordoba,slant_range,Starlink,1,Latency,0.2,inference
+Tokyo,slant_range,Starlink,1,Latency,0.2,inference
+Tolhuin,slant_range,Starlink,1,Latency,0.2,inference
+Nemea,slant_range,Starlink,1,Latency,0.2,inference
+Awarua,slant_range,Starlink,1,Latency,0.2,inference
+Singapore,slant_range,Starlink,1,Latency,0.2,inference
